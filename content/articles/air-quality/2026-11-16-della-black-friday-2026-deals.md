@@ -8,7 +8,7 @@ date: "2026-11-16"
 tags: ["air-quality", "black-friday", "2026", "della", "deals", "mini-split", "portable-ac", "coupon"]
 rating: 4.9
 price: "From $175.97"
-pinned: true
+pinned: false
 featuredImage: "https://pub-72fc2c7201a645ffa1e5b65b44be1573.r2.dev/articles/air-quality/della-black-friday-2026-deals/hero.jpg"
 ---
 
