@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import "./typography.css";
@@ -120,6 +121,19 @@ export default function RootLayout({
       className={`${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-brand-bg">
+        {/* Google Tag Manager：容器 ID GTM-MN98HTVD，覆盖全站所有页面 */}
+        <Script
+          id="gtm-loader"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MN98HTVD"
+          async
+        />
+        <Script id="gtm-init">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         <SiteHeader site={siteConfig} />
         <main className="flex-1">{children}</main>
         <SiteFooter site={siteConfig} />
